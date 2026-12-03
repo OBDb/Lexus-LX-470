@@ -1,0 +1,8 @@
+references:
+  - "https://en.wikipedia.org/wiki/Lexus_LX"
+
+generations:
+  - name: "Second Generation (J100)"
+    start_year: 1998
+    end_year: 2007
+    description: "Full-size SUV based on the Toyota Land Cruiser 100, with the 4.7 L 2UZ-FE V8 and full-time four-wheel drive."
